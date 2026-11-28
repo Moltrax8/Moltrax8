@@ -45,6 +45,7 @@ Actively competing with **AltaySec / AltayCTF**, demonstrating expertise across 
 ### 💻 Featured Projects
 
 *   **[DailyHub](https://github.com/Moltrax8/Dailyhub)** - A native Android productivity application built with Kotlin and Jetpack Compose. Engineered to handle complex task routing, subtasks, recurrence, and workout tracking, providing a seamless, cross-functional mobile experience.
+*   **[Keevra](https://github.com/Moltrax8/Keevra)** - A local-first, encrypted account directory for Windows, built with Tauri 2, React and Rust. The vault is a single encrypted file on your machine (Argon2id key derivation, XChaCha20-Poly1305), with encrypted attachments, auto-lock and clipboard clearing, and no cloud sync or telemetry. Pre-1.0 with signed update manifests; the Windows installers are not code-signed yet.
 *   **[InvoiceTrax](https://github.com/Moltrax8/InvoiceTrax)** - An invoice-processing pipeline built with Node.js, TypeScript, React and PostgreSQL. An AI model reads the invoice; separate deterministic code re-checks every amount with exact decimal arithmetic, flags duplicates, and sends anything unclear to a human approval screen before an idempotent accounting export. A portfolio project built on synthetic documents: not used in production, and the accounting integration is simulated.
 *   **Open-source contribution:** [knolo-core #263](https://github.com/HiveForensics-AI/knolo-core/pull/263) - fix for a bug in the `create-knolo-app` chat route, with a regression test (pull request open).
 
